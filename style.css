@@ -84,6 +84,7 @@ nav ul li a:hover {
 
 /* ヒーロー */
 .hero {
+  font-size: large;
   text-align: center;
   padding: 80px 20px;
   background: #ffffff;

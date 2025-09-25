@@ -28,53 +28,58 @@
 
     <!-- メインビジュアル -->
     <section class="hero">
-      <h2>市場価値の高い人材へ。</h2>
-      <p></p>
+      <h2>市場価値の高い人材を目指して</h2>
     </section>
 
     <!-- PROFILE -->
     <section id="profile">
       <div class="container">
         <h2 class="plofile-h2">PROFILE</h2>
-            <div class="job">
-        <p>名前：落合 菜々子</p>
-        <p>生年月日：1999年2月27日</p>
-        <p>所在地：静岡県菊川市</p>
-        <p>学習内容：HTML/CSS/JavaScript、独学でWeb制作</p>
-        <p>
-          目標：Webエンジニアとして経験を積み、フロントエンド・バックエンドどちらにも対応できる人材を目指しています。
-        </p>
+        <div class="job">
+          <p>名前：落合 菜々子</p>
+          <p>生年月日：1999年2月27日</p>
+          <p>所在地：静岡県菊川市</p>
+          <p>学習内容：HTML/CSS/JavaScript、独学でWeb制作</p>
+          <p>
+            目標：Webエンジニアとして経験を積み、フロントエンド・バックエンドどちらにも対応できる人材を目指しています。
+          </p>
         </div>
       </div>
 
       <div class="container">
         <h2 class="plofile-h2">CAREER</h2>
-        
         <div class="career">
-            <div class="job">
-                <p class="date">2021年3月 卒業</p>
-                <h3>城西国際大学　経営情報学部　総合経営学科</h3>
-            </div>
+          <div class="job">
+            <p class="date">2021年3月 卒業</p>
+            <h3>城西国際大学　経営情報学部　総合経営学科</h3>
+          </div>
 
-  <div class="job">
-     <p class="date">2021年4月〜2022年3月</p>
-     <h3>株式会社コスモネット</h3>
-     <p class="desc">営業職として法人顧客の新規開拓・既存フォローを担当。コミュニケーション力と課題解決力を培う。</p>
-  </div>
+          <div class="job">
+            <p class="date">2021年4月〜2022年3月</p>
+            <h3>株式会社コスモネット</h3>
+            <p class="desc">
+              営業職として法人顧客の新規開拓・既存フォローを担当。コミュニケーション力と課題解決力を培う。
+            </p>
+          </div>
 
-  <div class="job">
-    <p class="date">2022年4月〜2025年5月</p>
-    <h3>LEMON SODA MUSIC 株式会社</h3>
-    <p class="desc">サウンドクリエイティブをメインに映像制作やグッズデザイン等幅広く担当。技術のキャッチアップや自走力を培う。</p>
-  </div>
-</div>
+          <div class="job">
+            <p class="date">2022年4月〜2025年5月</p>
+            <h3>LEMON SODA MUSIC 株式会社</h3>
+            <p class="desc">
+              サウンドクリエイティブをメインに映像制作やグッズデザイン等幅広く担当。技術のキャッチアップや自走力を培う。
+            </p>
+          </div>
+        </div>
 
-          <div class="container">
-        <h2 class="plofile-h2">SKILL</h2>
-        <div class="career">
-            <div class="job">
-                <h3>HTML / CSS / Illustrator / After Effects / Premire pro / Logic pro</h3>
-            </div>
+        <div class="container">
+          <h2 class="plofile-h2">SKILL</h2>
+          <div class="job">
+            <h3>
+              HTML / CSS / Illustrator / After Effects / Premire pro / Logic pro
+            </h3>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- WORKS -->
@@ -94,41 +99,67 @@
     <section id="contact">
       <h2 class="plofile-h2">CONTACT</h2>
 
-<section id="contact" class="section">
-  <div class="container">
+      <section id="contact" class="section">
+        <div class="container">
+          <form
+            action="https://formsubmit.co/seven.tea.lab@gmail.com"
+            method="POST"
+          >
+            <!-- 送信設定 -->
+            <input
+              type="hidden"
+              name="_subject"
+              value="Portfolioからのお問い合わせ"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+            <input
+              type="hidden"
+              name="_next"
+              value="https://yourname.github.io/portfolio/thanks.html"
+            />
+            <input type="text" name="_honey" style="display: none" />
+            <!-- ハニーポット -->
 
-    <form action="https://formsubmit.co/seven.tea.lab@gmail.com" method="POST">
-      <!-- 送信設定 -->
-      <input type="hidden" name="_subject" value="Portfolioからのお問い合わせ">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://yourname.github.io/portfolio/thanks.html">
-      <input type="text" name="_honey" style="display:none">  <!-- ハニーポット -->
+            <p>
+              <label for="name">お名前 ※</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                required
+                placeholder="山田 太郎"
+              />
+            </p>
 
-      <p>
-        <label for="name">お名前 ※</label>
-        <input id="name" name="name" type="text" required placeholder="山田 太郎">
-      </p>
+            <p>
+              <label for="email">メールアドレス ※</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="mail@example.com"
+              />
+            </p>
 
-      <p>
-        <label for="email">メールアドレス ※</label>
-        <input id="email" name="email" type="email" required placeholder="mail@example.com">
-      </p>
+            <p>
+              <label for="message">お問い合わせ詳細 ※</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+                placeholder="内容を入力してください。"
+              ></textarea>
+            </p>
 
-      <p>
-        <label for="message">お問い合わせ詳細 ※</label>
-        <textarea id="message" name="message" rows="6" required placeholder="内容を入力してください。"></textarea>
-      </p>
+            <button type="submit">送信する</button>
+          </form>
 
-      <button type="submit">送信する</button>
-    </form>
-
-    <p class="link"><a href="https://github.com/yourname">GitHub</a></p>
-  </div>
-</section>
-
+          <p class="link"><a href="https://github.com/yourname">GitHub</a></p>
+        </div>
+      </section>
     </section>
-
-    
 
     <!-- フッター -->
     <footer>
