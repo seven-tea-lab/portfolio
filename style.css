@@ -156,7 +156,7 @@ section {
 }
 .work-card {
   text-align: center;
-  font-size: 15px;
+  font-size: 20px;
   font-weight: 500;
   color: #ffffff;
   display: block;
@@ -166,6 +166,21 @@ section {
   background: #444;
   padding: 16px;
   margin-bottom: 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.work-card {
+  position: relative;
+}
+.work-card .card-link {
+  position: absolute;
+  inset: 0; /* 上下左右0で全面クリック */
+}
+
+.work-figure img {
+  width: 100%; /* 横幅をカードいっぱいに広げる */
+  height: 140px; /* 高さを固定（お好みで調整） */
+  object-fit: cover; /* アスペクト比を保ちながらトリミング */
   border-radius: 8px;
 }
 
